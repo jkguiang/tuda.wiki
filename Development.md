@@ -1,0 +1,3 @@
+To begin development on Monicron, you must first get its Docker container up and running. As such, before reading the remainder of this guide, be sure you have the following items:
+1. An lxplus environment with access to Spark on CERN (a [CERN VM](https://openstack.cern.ch/project/instances/) is perfect for this) with Docker installed (following these [instructions]())
+2. A valid keytab (instructions for producing a keytab on lxplus can be found [here]())
