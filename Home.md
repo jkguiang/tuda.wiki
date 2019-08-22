@@ -1,4 +1,3 @@
-# Welcome!
 This is the wiki for Monicron, the main tool in the TUDA repository. Here, you will find the full documentation of Monicron, from description of its core purpose and function to technical discussions about contributing to and operating the application. Monicron is a tool produced in part by funding from Google Summer of Code (GSoC) in collaboration with CERN-HSF.
 
 ![Logos](https://github.com/jkguiang/tuda/blob/master/docs/assets/logos.png)
