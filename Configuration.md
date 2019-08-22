@@ -27,7 +27,7 @@ def fetch_foo(hdfs_path):
 ```
 Note that we have associated the function `fetch_foo` with the tag "foo" and the cache "socal" through the decorator `@fetch_wrapper`. This will be important later, but this essentially allows for a plugin system such that new fetchers and aggregations may be added at will for any cache and tied together by a single configuration file.
 
-# Writing a Set of Aggregations
+## Writing a Set of Aggregations
 Aggregations must be written to a file or set of files in [/aggs](https://github.com/jkguiang/tuda/tree/master/monit/aggs). For example, for a source "foo," an aggregation would look like this:
 ```python
 from .agg_utils import agg_wrapper
@@ -71,7 +71,7 @@ Finally, an aggregation may point to several sources. This is done by simply inc
 ```
 You may have noticed that we do not specify a cache here. One is free to do that by supplying a cache name to the cache keyword in the `@agg_wrapper` decorator, but it is empty by default under the assumption that aggregations are likely to be re-used for many different caches.
 
-# Writing a configuration file
+## Writing a configuration file
 Configuration files must be written in valid JSON format to a file in [/configs](https://github.com/jkguiang/tuda/tree/master/monit/configs):
 ```python
 {
