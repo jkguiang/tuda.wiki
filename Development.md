@@ -2,7 +2,7 @@ To begin development on Monicron, you must first get its Docker container up and
 1. An lxplus environment with access to Spark on CERN (a [CERN VM](https://openstack.cern.ch/project/instances/) is recommended)
 2. A valid keytab (instructions for producing a keytab on lxplus can be found [here]())
 
-# Establishing a Monicron Development Environment
+## Establishing a Monicron Development Environment
 1. Clone or otherwise download this repository
 2. Install Docker (instructions can be found [here](https://docs.docker.com/install/))
 3. Download the CERN HDFS Docker Image (following these [instructions](https://hadoop-user-guide.web.cern.ch/hadoop-user-guide/getstart/client_docker.html))
