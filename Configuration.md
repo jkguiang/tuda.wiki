@@ -3,6 +3,7 @@ Monicron can be configured for any data source whose long-term records are store
 2. [Write a Fetching Function](#writing-a-fetching-function)
 3. [Write a Set of Aggregations](#writing-a-set-of-aggregations)
 4. [Write a Configuration File](#writing-a-configuration-file)
+5. [Write a Pull Request](https://github.com/jkguiang/tuda/pulls)
 
 ## Writing a Fetching Function
 Fetching functions must be written to a file in [/fetchers](https://github.com/jkguiang/tuda/tree/master/monit/fetchers). Here's an example:
