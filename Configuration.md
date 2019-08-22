@@ -1,10 +1,10 @@
 Monicron can be configured for any data source whose long-term records are stored on HDFS at CERN. To add a new source, one must do the following:
-1. [Establish a Monicron Development Environment](#establishing-a-monicron-development-environment) (optional)
-2. [Write a Fetching Function](#write-a-fetching-function)
-3. [Write a Set of Aggregations](#write-a-set-of-aggregations)
-4. [Write a Configuration File](#write-a-configuration-file)
+1. [Establish a Monicron Development Environment](https://github.com/jkguiang/tuda/wiki/Development#establishing-a-monicron-development-environment) (optional)
+2. [Write a Fetching Function](#writing-a-fetching-function)
+3. [Write a Set of Aggregations](#writing-a-set-of-aggregations)
+4. [Write a Configuration File](#writing-a-configuration-file)
 
-## Write a Fetching Function
+## Writing a Fetching Function
 Fetching functions must be written to a file in [/fetchers](https://github.com/jkguiang/tuda/tree/master/monit/fetchers). Here's an example:
 ```python
 from .fetch_utils import fetch_wrapper, SPARK_SESSION as spark
@@ -26,7 +26,7 @@ def fetch_foo(hdfs_path):
 ```
 Note that we have associated the function `fetch_foo` with the tag "foo" and the cache "socal" through the decorator `@fetch_wrapper`. This will be important later, but this essentially allows for a plugin system such that new fetchers and aggregations may be added at will for any cache and tied together by a single configuration file.
 
-# Write a Set of Aggregations
+# Writing a Set of Aggregations
 Aggregations must be written to a file or set of files in [/aggs](https://github.com/jkguiang/tuda/tree/master/monit/aggs). For example, for a source "foo," an aggregation would look like this:
 ```python
 from .agg_utils import agg_wrapper
@@ -70,7 +70,7 @@ Finally, an aggregation may point to several sources. This is done by simply inc
 ```
 You may have noticed that we do not specify a cache here. One is free to do that by supplying a cache name to the cache keyword in the `@agg_wrapper` decorator, but it is empty by default under the assumption that aggregations are likely to be re-used for many different caches.
 
-# Write a configuration file
+# Writing a configuration file
 Configuration files must be written in valid JSON format to a file in [/configs](https://github.com/jkguiang/tuda/tree/master/monit/configs):
 ```python
 {
